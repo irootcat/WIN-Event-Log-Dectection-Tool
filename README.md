@@ -8,9 +8,9 @@ A small detection tool for Windows, built with Python and PowerShell.
 
 # What it detects
 
-\Encoded PowerShell\*\* (MITRE ATT\&CK T1059.001): a Sigma-style rule run against Sysmon process events
+Encoded PowerShell (MITRE ATT\&CK T1059.001): a Sigma-style rule run against Sysmon process events
 
-\Possible account compromise\*\* (T1110, T1136.001): 5+ failed logins, then a success, then a new administrator account
+Possible account compromise (T1110, T1136.001): 5+ failed logins, then a success, then a new administrator account
 
 
 
