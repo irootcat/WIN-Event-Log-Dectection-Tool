@@ -1,4 +1,4 @@
-\# Windows Event Log Detector
+# Windows Event Log Detector
 
 
 
@@ -6,7 +6,7 @@ A small detection tool for Windows, built with Python and PowerShell.
 
 
 
-\## What it detects
+# What it detects
 
 \- \*\*Encoded PowerShell\*\* (MITRE ATT\&CK T1059.001): a Sigma-style rule run against Sysmon process events
 
@@ -14,7 +14,7 @@ A small detection tool for Windows, built with Python and PowerShell.
 
 
 
-\## Requirements
+# Requirements
 
 Windows, Python 3, Sysmon, and PowerShell run as Administrator.
 
@@ -36,7 +36,7 @@ The correlation check also needs auditing turned on:
 
 
 
-\## Usage
+# Usage
 
 Encoded PowerShell:
 
@@ -60,7 +60,7 @@ Attack chain. `test\_chain.ps1` creates and then removes temporary local account
 
 
 
-\## Limitations
+# Limitations
 
 \- Supports only part of Sigma: exact match, `contains`, `startswith`, `endswith`, `re`, and `and` conditions
 
